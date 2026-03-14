@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anubhav Flavours — Made with Love, Served with Experience</title>
+  <meta name="description" content="Anubhav Flavours is a homegrown Indian food brand creating authentic, small-batch flavour experiences — artisanal chocolates, syrups, Schezwan sauce, Sindhi pickles & sugar-free mithai.">
+  <meta property="og:title" content="Anubhav Flavours — Made with Love, Served with Experience">
+  <meta property="og:description" content="Handcrafted homemade flavours from our kitchen to yours.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/logo-dark.png">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <a href="/" class="nav-logo">
+      <span class="nav-logo-text">Anubhav Flavours</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/pages/products">Products</a></li>
+      <li><a href="/pages/about">Our Story</a></li>
+      <li><a href="/pages/contact" class="nav-cta">Order Now</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="/">Home</a>
+    <a href="/pages/products">Products</a>
+    <a href="/pages/about">Our Story</a>
+    <a href="/pages/contact">Order Now</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-texture"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Homemade Flavour Brand</p>
+        <h1 class="hero-title">
+          Food made with<br>
+          <em>love always</em><br>
+          tastes better.
+        </h1>
+        <p class="hero-tagline">
+          Made with Love &amp; Served with Experience
+        </p>
+        <div class="hero-actions">
+          <a href="/pages/products" class="btn-primary">Explore Flavours</a>
+          <a href="/pages/about" class="btn-outline">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-image-side">
+        <div class="hero-logo-display">
+          <div class="hero-logo-ring"></div>
+          <div class="hero-logo-ring-2"></div>
+          <img src="images/logo-dark.png" alt="Anubhav Flavours Logo" onerror="this.style.display='none'">
+          <!-- Fallback SVG logo illustration -->
+          <svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" style="position:absolute;opacity:0.9;">
+            <defs>
+              <radialGradient id="bowlGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#E8B85A"/>
+                <stop offset="100%" stop-color="#8B4513"/>
+              </radialGradient>
+            </defs>
+            <!-- Steam wisps -->
+            <path d="M85 85 Q80 70 85 55 Q90 40 85 28" stroke="#D4A043" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+            <path d="M100 80 Q95 65 100 50 Q105 35 100 23" stroke="#D4A043" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+            <!-- Bowl -->
+            <ellipse cx="120" cy="148" rx="75" ry="24" fill="url(#bowlGrad)" opacity="0.9"/>
+            <path d="M45 148 Q45 188 120 188 Q195 188 195 148" fill="#6B3410" opacity="0.85"/>
+            <!-- Bowl rim highlight -->
+            <ellipse cx="120" cy="148" rx="75" ry="8" fill="#C27A2B" opacity="0.5"/>
+            <ellipse cx="120" cy="148" rx="70" ry="20" fill="none" stroke="#E8B85A" stroke-width="1" opacity="0.4"/>
+            <!-- Handle -->
+            <path d="M192 152 Q210 148 208 160 Q206 170 192 165" fill="#8B4513"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="flavour-strip">
+    <div class="flavour-strip-inner" id="marqueeStrip">
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Artisanal Chocolates</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Flavoured Syrups</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Schezwan Sauce</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Sindhi Pickle</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Sugar-Free Mithai</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Small Batch</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Homemade Quality</span>
+      <span class="flavour-strip-item"><span class="flavour-strip-dot"></span>Traditional Recipes</span>
+    </div>
+  </div>
+
+  <!-- STORY SECTION -->
+  <section class="story-section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-visual reveal">
+          <div class="story-frame">
+            <div class="story-frame-inner">
+              <div class="story-icon">👩‍🍳</div>
+              <p class="story-frame-text">"There is magic in her hands — every dish she makes tells a story."</p>
+              <div style="width:48px;height:1px;background:var(--amber);margin:0 auto;"></div>
+              <p style="font-family:var(--font-ui);font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-top:0.5rem;">The Anubhav Story</p>
+            </div>
+          </div>
+          <div class="story-accent-box">
+            <div class="story-accent-num">5+</div>
+            <div class="story-accent-label">Product Categories</div>
+          </div>
+        </div>
+        <div class="story-text">
+          <p class="section-eyebrow reveal">Our Story</p>
+          <h2 class="section-title reveal reveal-delay-1">Born from a<br><em>Mother's Kitchen</em></h2>
+          <p class="story-body reveal reveal-delay-2">
+            Anubhav Flavours was created from a simple belief: food made with experience and love always tastes better. Inspired by family recipes and the extraordinary cooking of our mom, the brand was born to share those authentic flavours with more people.
+          </p>
+          <p class="story-body reveal reveal-delay-2">
+            From handcrafted artisanal chocolates to traditional Sindhi pickles — every product reflects the warmth and care of homemade food. We don't use mass-produced shortcuts. Everything is small-batch, made with honest ingredients, and prepared the old way.
+          </p>
+          <div class="story-quote reveal reveal-delay-3">
+            <p>"Anubhav means 'experience' in Hindi — and that's exactly what we want every bite to be. An experience you remember."</p>
+          </div>
+          <a href="/pages/about" class="btn-primary reveal reveal-delay-4">Read Our Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-header">
+        <p class="section-eyebrow reveal">Our Flavours</p>
+        <h2 class="section-title reveal reveal-delay-1">A World of<br><em>Handcrafted Taste</em></h2>
+        <p class="section-sub reveal reveal-delay-2">From indulgent chocolates to bold sauces — every product we make carries the soul of a home kitchen.</p>
+        <div class="product-filter reveal reveal-delay-3">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="chocolate">Chocolates</button>
+          <button class="filter-btn" data-category="syrup">Syrups</button>
+          <button class="filter-btn" data-category="sauce">Sauce</button>
+          <button class="filter-btn" data-category="pickle">Pickle</button>
+          <button class="filter-btn" data-category="mithai">Mithai</button>
+        </div>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal" data-category="chocolate">
+          <div class="product-card-img" style="background:#2C1810;">
+            <span class="product-emoji">🍫</span>
+            <span class="product-tag">Handcrafted</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-category">Artisanal Chocolates</p>
+            <h3 class="product-name">Premium Chocolates</h3>
+            <p class="product-desc">Handcrafted with premium ingredients and indulgent flavour combinations.</p>
+            <div class="product-variants">
+              <span class="variant-chip">Fruit &amp; Nut</span>
+              <span class="variant-chip">Orange</span>
+              <span class="variant-chip">Roasted Almond</span>
+              <span class="variant-chip">Coffee</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1" data-category="syrup">
+          <div class="product-card-img" style="background:#1A3A1A;">
+            <span class="product-emoji">🍹</span>
+            <span class="product-tag">Refreshing</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-category">Flavoured Syrups</p>
+            <h3 class="product-name">Fruit Syrups</h3>
+            <p class="product-desc">Vibrant fruit syrups for beverages, mocktails, sodas and desserts.</p>
+            <div class="product-variants">
+              <span class="variant-chip">Orange</span>
+              <span class="variant-chip">Apple</span>
+              <span class="variant-chip">Kalla Khatta</span>
+              <span class="variant-chip">Litchi</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-2" data-category="sauce">
+          <div class="product-card-img" style="background:#3A0A0A;">
+            <span class="product-emoji">🌶️</span>
+            <span class="product-tag">Bold & Spicy</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-category">Signature Sauce</p>
+            <h3 class="product-name">Schezwan Sauce</h3>
+            <p class="product-desc">Bold Kashmiri &amp; Guntur chillies blended with garlic, ginger and aromatic spices.</p>
+            <div class="product-variants">
+              <span class="variant-chip">Momos</span>
+              <span class="variant-chip">Noodles</span>
+              <span class="variant-chip">Fried Rice</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-1" data-category="pickle">
+          <div class="product-card-img" style="background:#2A1A00;">
+            <span class="product-emoji">🥭</span>
+            <span class="product-tag">Traditional</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-category">Traditional Pickle</p>
+            <h3 class="product-name">Mitthi Ambdi</h3>
+            <p class="product-desc">Authentic Sindhi sweet mango pickle crafted using traditional homemade methods.</p>
+            <div class="product-variants">
+              <span class="variant-chip">Sweet Mango</span>
+              <span class="variant-chip">Sindhi Recipe</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-2" data-category="mithai">
+          <div class="product-card-img" style="background:#1A2A1A;">
+            <span class="product-emoji">🪄</span>
+            <span class="product-tag">Sugar-Free</span>
+          </div>
+          <div class="product-card-body">
+            <p class="product-category">Healthy Sweets</p>
+            <h3 class="product-name">Dry Fruit Mithai</h3>
+            <p class="product-desc">Premium dry fruits, no added sugar. Perfect for festive gifting or everyday indulgence.</p>
+            <div class="product-variants">
+              <span class="variant-chip">Sugar-Free</span>
+              <span class="variant-chip">Festive Gifting</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal reveal-delay-3" style="display:flex;align-items:center;justify-content:center;min-height:240px;background:var(--parchment);border:2px dashed var(--border-warm);">
+          <div style="text-align:center;padding:2rem;">
+            <p style="font-size:2rem;margin-bottom:1rem;">🌟</p>
+            <p class="product-name" style="margin-bottom:0.5rem;">Coming Soon</p>
+            <p class="product-desc">More flavours on the way. Follow us for updates.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;" class="reveal">
+        <a href="/pages/products" class="btn-primary">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES SECTION -->
+  <section class="values-section">
+    <div class="container">
+      <div class="values-header">
+        <p class="section-eyebrow reveal">Why Choose Us</p>
+        <h2 class="section-title reveal reveal-delay-1">The Anubhav<br><em>Promise</em></h2>
+        <p class="section-sub reveal reveal-delay-2">Everything we make is rooted in these values — because good food deserves honest foundations.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-icon">🌿</div>
+          <h3 class="value-title">Authenticity</h3>
+          <p class="value-text">Every product is inspired by traditional recipes and homemade cooking methods passed down through generations.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon">🫙</div>
+          <h3 class="value-title">Small Batch Quality</h3>
+          <p class="value-text">We never rush. Every product is prepared in small batches with complete attention to detail and care.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon">✋</div>
+          <h3 class="value-title">Honest Ingredients</h3>
+          <p class="value-text">Quality ingredients without unnecessary additives or shortcuts. What goes in is what you taste.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon">❤️</div>
+          <h3 class="value-title">Made with Care</h3>
+          <p class="value-text">Food crafted with passion, experience and love — you can taste the difference in every bite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="testimonials-header">
+        <p class="section-eyebrow reveal">Loved by Foodies</p>
+        <h2 class="section-title reveal reveal-delay-1">What Our<br><em>Customers Say</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Schezwan sauce is absolutely incredible — better than anything I've had in a restaurant. The flavour depth is unreal!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PR</div>
+            <div>
+              <p class="testimonial-name">Priya R.</p>
+              <p class="testimonial-location">Pune</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Mitthi Ambdi pickle reminded me exactly of my nani's recipe. So authentic, so nostalgic. Ordered three jars already!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SK</div>
+            <div>
+              <p class="testimonial-name">Sunita K.</p>
+              <p class="testimonial-location">Mumbai</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The chocolate selection is exquisite. The coffee chocolate is my personal favourite — smooth, rich, and perfectly balanced."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AM</div>
+            <div>
+              <p class="testimonial-name">Arjun M.</p>
+              <p class="testimonial-location">Delhi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title reveal">Ready to taste<br><em>something real?</em></h2>
+        <p class="cta-sub reveal reveal-delay-1">Order directly via WhatsApp — fresh, homemade, delivered to your door.</p>
+        <div class="cta-actions reveal reveal-delay-2">
+          <a href="https://wa.me/919999999999?text=Hi%20Anubhav%20Flavours!%20I%20would%20like%20to%20place%20an%20order." class="whatsapp-btn" target="_blank">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Order on WhatsApp
+          </a>
+          <a href="/pages/contact" class="btn-outline">Send Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">
+            <span class="footer-brand-name">Anubhav Flavours</span>
+          </div>
+          <p class="footer-tagline">Made with Love, Served with Experience.<br>Handcrafted homemade flavours from our kitchen to yours.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link">in</a>
+            <a href="#" class="social-link">ig</a>
+            <a href="#" class="social-link">fb</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Navigate</p>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/pages/products">Products</a></li>
+            <li><a href="/pages/about">Our Story</a></li>
+            <li><a href="/pages/contact">Order Now</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Products</p>
+          <ul class="footer-links">
+            <li><a href="/pages/products">Chocolates</a></li>
+            <li><a href="/pages/products">Syrups</a></li>
+            <li><a href="/pages/products">Schezwan Sauce</a></li>
+            <li><a href="/pages/products">Sindhi Pickle</a></li>
+            <li><a href="/pages/products">Dry Fruit Mithai</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-col-title">Contact</p>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/919999999999">WhatsApp Us</a></li>
+            <li><a href="/pages/contact">Place an Order</a></li>
+            <li><a href="mailto:hello@anubhavflavours.com">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 Anubhav Flavours. Crafted with love in India. 🇮🇳</p>
+        <p class="footer-copy">Made with <span style="color:var(--gold)">♥</span> for homemade food lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
